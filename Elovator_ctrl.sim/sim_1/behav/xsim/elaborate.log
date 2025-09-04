@@ -1,0 +1,41 @@
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/xillinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot elvator_tb_behav xil_defaultlib.elvator_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 28 for port 'count' [D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/elovator_design.v:104]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=5) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado_projects/Elovator_ctrl/Elovator_ctrl.srcs/sources_1/new/Dff.v" Line 6. Module Dff(n=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.Dff(n=5)
+Compiling module xil_defaultlib.Edge_detector
+Compiling module xil_defaultlib.Level_to_pulse(n=5)
+Compiling module xil_defaultlib.Dff(n=1)
+Compiling module xil_defaultlib.Level_to_pulse_default
+Compiling module xil_defaultlib.req_reg
+Compiling module xil_defaultlib.priority_unit
+Compiling module xil_defaultlib.priority_reg
+Compiling module xil_defaultlib.jk_ff
+Compiling module xil_defaultlib.priority_ctrl
+Compiling module xil_defaultlib.control_unit
+Compiling module xil_defaultlib.floor_status
+Compiling module xil_defaultlib.timing_unit
+Compiling module xil_defaultlib.elovator_design
+Compiling module xil_defaultlib.elvator_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot elvator_tb_behav

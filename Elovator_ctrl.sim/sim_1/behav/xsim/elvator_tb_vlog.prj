@@ -1,0 +1,21 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Elovator_ctrl.srcs/sources_1/new/Dff.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/Edge_detector.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/Level_to_pulse.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/control_unit.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/elovator_design.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/floor_status.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/jk_ff.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/priority_ctrl.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/priority_reg.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/priority_unit.v" \
+"../../../../Elovator_ctrl.srcs/sources_1/new/req_reg.v" \
+"../../../../../elovater_controller/elovater_controller.srcs/sources_1/new/timing_unit.v" \
+"../../../../Elovator_ctrl.srcs/sim_1/new/elvator_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

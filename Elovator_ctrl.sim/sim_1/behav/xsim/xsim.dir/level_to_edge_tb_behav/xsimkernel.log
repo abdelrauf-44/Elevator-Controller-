@@ -1,0 +1,7 @@
+Running: xsim.dir/level_to_edge_tb_behav/xsimk.exe -simmode gui -wdb level_to_edge_tb_behav.wdb -simrunnum 0 -socket 11115
+Design successfully loaded
+Design Loading Memory Usage: 8592 KB (Peak: 8592 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 9176 KB (Peak: 9176 KB)
+Simulation CPU Usage: 109 ms
