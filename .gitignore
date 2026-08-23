@@ -1,0 +1,24 @@
+# Vivado generated files and directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.log
+*.jou
+*.str
+*.wdb
+*.vcd
+*.bit
+*.bin
+*.dcp
+*.rpt
+.Xil/
+hd_visual/
+xsim.dir/
+
+# Temp files
+*.tmp
+*~
+*.swp
+*.bak
